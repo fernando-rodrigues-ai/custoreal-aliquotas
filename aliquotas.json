@@ -1,0 +1,14 @@
+{
+  "versao": 1,
+  "dataAtualizacao": "09/12/2026",
+  "fonte": "Resolução do Senado, dez/2026",
+  "anos": [
+    { "ano": 2027, "cbs": 10.4, "ibs": 0.1,  "icmsIss": 100, "situacao": "oficial" },
+    { "ano": 2028, "cbs": 10.4, "ibs": 0.1,  "icmsIss": 100, "situacao": "estimativa" },
+    { "ano": 2029, "cbs": 10.4, "ibs": 1.77, "icmsIss": 90,  "situacao": "estimativa" },
+    { "ano": 2030, "cbs": 10.4, "ibs": 3.54, "icmsIss": 80,  "situacao": "estimativa" },
+    { "ano": 2031, "cbs": 10.4, "ibs": 5.31, "icmsIss": 70,  "situacao": "estimativa" },
+    { "ano": 2032, "cbs": 10.4, "ibs": 7.08, "icmsIss": 60,  "situacao": "estimativa" },
+    { "ano": 2033, "cbs": 10.4, "ibs": 17.7, "icmsIss": 0,   "situacao": "estimativa" }
+  ]
+}
